@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://asy-syuhada.pojoktic.my.id/sitemap.xml
+
+# Crawl-delay untuk mengurangi beban server
+Crawl-delay: 10
